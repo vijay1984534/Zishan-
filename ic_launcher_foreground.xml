@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer subtle gold ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,24 A30,30 0 1,1 53.99,24 Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#D4AF37" />
+    <!-- Compass / Judicial Balance Pillar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52.2,34 h3.6 v34 h-3.6 z" />
+    <!-- Base pedestal -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M40,68 h28 v4 h-28 z" />
+    <!-- Balance crossbar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,42 h40 v3 h-40 z" />
+    <!-- Left pan -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M34,45 L29,57 L39,57 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,57 C28,60.5 31,62 34,62 C37,62 40,60.5 40,57 Z" />
+    <!-- Right pan -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M74,45 L69,57 L79,57 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M68,57 C68,60.5 71,62 74,62 C77,62 80,60.5 80,57 Z" />
+</vector>
